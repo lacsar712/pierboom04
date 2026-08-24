@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "aac94355-97cb-4e4c-b724-eafd2e3abaf9",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug619-pierboom04-main\\aac94355-97cb-4e4c-b724-eafd2e3abaf9.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "cf6dc24b-2119-4a9a-a624-1f707d05fd2c",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug619-pierboom04-main\\_claude_main.out.txt"
+}
